@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T09:04:57.326Z",
+  "savedAt": "2026-11-28T09:05:49.869Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -42,6 +42,16 @@
       "id": "c317f165-8d5e-4695-9349-d51eed310e2e",
       "title": "US003: Mobile Meal Pickup Ordering & Meal Plan Checkout",
       "description": "As a Student Diner, I want to place a mobile pickup order and pay with my campus meal plan or dining dollars so I can skip long lunch lines between classes.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Users can customize eligible dishes, choose a pickup window, and complete checkout using campus meal credits.\n\n[ ] Pass/Fail: Submitting an order deducts the balance and generates a pickup order number with estimated ready time.",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "b9c0aa74-dfbb-4de6-9f2f-cf07bbab0e1e",
+      "title": "US004: Live Dining Hall Crowd & Wait Time Meter",
+      "description": "As a Student Diner, I want to check live occupancy levels and estimated line wait times for each campus dining hall so I can pick the least crowded location.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Each dining hall card displays current capacity percentage and an estimated wait time in minutes.\n\n[ ] Pass/Fail: Occupancy indicators refresh automatically at least every 60 seconds during operating hours.",
       "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
       "status": "todo",
       "type": "User Story",
