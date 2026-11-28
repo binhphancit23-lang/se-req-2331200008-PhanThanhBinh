@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:08:46.557Z",
+  "savedAt": "2026-11-28T08:09:59.664Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -32,6 +32,16 @@
       "id": "0b7767f1-7cbc-4cf0-bc57-664b7f8ee4ba",
       "title": "US002: Drag-and-Drop Multi-Term Course Planner",
       "description": "As a Student, I want to drag and drop courses across multiple academic semesters on a visual roadmap, so that I can easily plan and reorganize my multi-year graduation schedule.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: When a student drags a course card from Fall 2026 to Spring 2027, the course moves to the target term and updates total term credits immediately.\n\n[ ] Pass/Fail: If moving a course causes a dependent course in an earlier or same semester to violate prerequisite order, the system high",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "31ab8061-1db1-4ee9-883e-6aee9b276af4",
+      "title": "US003: Real-Time Graduation Progress & Credit Tracker",
+      "description": "As a Student, I want to view a real-time breakdown of my completed, in-progress, and remaining degree credits categorized by Core, Major, and Elective requirements, so that I know whether I am on track to graduate on time.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Adding or removing a 3-credit course in the planner updates the corresponding requirement category progress bar and remaining credit count within 1 second.\n\n[ ] Pass/Fail: When all degree category minimums and total credit requirements are",
       "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
       "status": "todo",
       "type": "User Story",
