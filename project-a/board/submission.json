@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:11:08.940Z",
+  "savedAt": "2026-11-28T08:24:03.728Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -52,6 +52,16 @@
       "id": "339f96df-35f6-43cc-9605-22b0af93edab",
       "title": "US004: Academic Advisor Roadmap Review & Approval",
       "description": "As an Academic Advisor, I want to review a student's submitted degree roadmap, leave inline comments on specific semesters, and mark the plan as \"Approved\" or \"Needs Revision\", so that I can guide students effectively during advising sessions.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: When a student submits a roadmap for review, the assigned advisor can open the roadmap, attach comments to individual terms, and change its status to \"Approved\" or \"Needs Revision\".\n\n[ ] Pass/Fail: Once an advisor subm",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "7cb62f9e-faad-4e5d-bd75-bfe0fa89e134",
+      "title": "US005: Registrar Course Catalog & Degree Audit Sync",
+      "description": "As a Registrar Admin, I want to sync updated course catalogs and degree rules from SIS into Pathfinder so student roadmaps stay accurate.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Triggering an SIS sync updates course offerings and prerequisites in search within 5 seconds.\n\n[ ] Pass/Fail: When degree rules change, affected unapproved roadmaps show a review alert banner.",
       "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
       "status": "todo",
       "type": "User Story",
