@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T09:06:39.121Z",
+  "savedAt": "2026-11-28T09:07:22.093Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -65,6 +65,36 @@
       "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "e6664527-c3d7-437a-b69c-1cc236accf8e",
+      "title": "NFR Epic 1: Offline Resilience & Auto-Sync: The Kitchen Display System (KDS) must ",
+      "description": "Offline Resilience & Auto-Sync: The Kitchen Display System (KDS) must operate offline without crashing or losing active queue data for at least 15 minutes during basement Wi-Fi outages, and automatically synchronize incoming/completed orders within 5 seconds once connectivity is restored.",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "0f55fdbe-042f-460f-a0fb-0195013457c1",
+      "title": "NFR Epic 2: Real-Time Menu & Order Synchronization: Inventory status updates (such",
+      "description": "Real-Time Menu & Order Synchronization: Inventory status updates (such as marking an item \"Sold Out\") and new student orders must propagate between the Kitchen Display System and student mobile apps in under 2 seconds.",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "e5b4308b-fde0-46c2-a293-66c7e3ada47e",
+      "title": "NFR Epic 3: Allergen Filtering Accuracy & Usability: Allergen filters (e.g., \"No P",
+      "description": "Allergen Filtering Accuracy & Usability: Allergen filters (e.g., \"No Peanuts\") must completely hide all matching food items from the menu UI with 100% accuracy and zero accidental display, preventing allergic reactions and ordering anxiety.",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
