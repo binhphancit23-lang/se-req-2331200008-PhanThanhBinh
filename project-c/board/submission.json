@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:25:23.672Z",
+  "savedAt": "2026-11-28T09:03:23.218Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "2cb80fa6-7901-487e-91b1-93dc0865e851",
+      "title": "US001: Daily Dining Hall Menu & Dietary Filtering",
+      "description": "As a Student Diner, I want to view daily dining hall menus and filter dishes by dietary tags (Vegan, Gluten-Free, Nut-Free) so I can quickly find safe meals on campus.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Selecting a dining hall and meal period displays all scheduled menu items with allergen icons.\n\n[ ] Pass/Fail: Toggling any dietary filter hides incompatible dishes within 1 second.",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "Requirement: \"I need to filter the entire menu. If I check 'No Peanuts', I don't even want to see the peanut butter cookie on the screen.\"\nWhy it is vague: The scope of \"entire menu\" and the exact allergen filtering behavior are ambiguous. It is unclear whether the filter only hides items containing peanuts as a direct ingredient or also hides items prepared in shared equipment (\"may contain traces of peanuts\"), and whether the user's allergen preference should persist across sessions or reset per order.",
     "ambiguity2": "Requirement: \"I need to be able to mark an item as 'Sold Out' instantly.\"\nWhy it is vague: \"Instantly\" lacks a measurable latency target (e.g., within 2 seconds), and the requirement does not specify how the system should handle edge cases—such as students who already have the item in their active shopping cart or are mid-checkout when the chef marks it as \"Sold Out\".",
