@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T09:00:23.891Z",
+  "savedAt": "2026-11-28T09:01:05.886Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -52,6 +52,16 @@
       "id": "b1227981-5db8-400f-90e8-c08d4242d36d",
       "title": "US004: Driver Route Shift Start & Passenger Count Update",
       "description": "As a Shuttle Driver, I want to start my assigned route shift and quickly tap to update passenger boarding counts so dispatchers and riders get accurate live status.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Tapping \"Start Shift\" activates GPS broadcasting and displays the driver's shuttle on the live student map.\n\n[ ] Pass/Fail: Driver increment/decrement taps update the shuttle's occupancy status within 5 seconds.",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "6347fedd-b78e-4255-9baf-094521f50968",
+      "title": "US005: Dispatcher Detour Management & Fleet Monitoring",
+      "description": "As a Transit Dispatcher, I want to monitor all active shuttles and publish temporary route detours or stop closures so students receive accurate routing during campus events.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Creating a detour immediately updates the affected route polyline on the student map.\n\n[ ] Pass/Fail: Closing a stop marks it inactive and notifies riders subscribed to that stop within 10 seconds.",
       "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
       "status": "todo",
       "type": "User Story",
