@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T07:21:52.078Z",
+  "groups": [
+    {
+      "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "faabb9b5-e3e7-4a96-a902-1414d74a1096",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Requirement: \"I need to filter the entire menu. If I check 'No Peanuts', I don't even want to see the peanut butter cookie on the screen.\"\nWhy it is vague: The scope of \"entire menu\" and the exact allergen filtering behavior are ambiguous. It is unclear whether the filter only hides items containing peanuts as a direct ingredient or also hides items prepared in shared equipment (\"may contain traces of peanuts\"), and whether the user's allergen preference should persist across sessions or reset per order.",
+    "ambiguity2": "Requirement: \"Also, I want to be able to auction items, not just set a fixed price.\"\nWhy it is vague: The auction requirement lacks critical business rules and parameters, including minimum bid increments, default or customizable auction durations, reserve price options, anti-sniping rules, and how binding bids are enforced given that payments happen offline.",
+    "conflictSolution": "Conflict: The University Legal Team prohibits the app from processing any financial transactions or holding funds due to regulatory compliance (\"we are not a bank\"), requiring peer-to-peer payments via cash or Venmo. Conversely, the Student Union President wants to collect a 2% transaction fee on sales to fund club activities.\nProposed Solution: Remove all in-app payment processing and percentage-based transaction fees to comply with legal constraints. Instead, fund Student Union club activities through non-transactional revenue models, such as optional seller listing boosts/featured placement fees paid externally via the Student Union's official portal, or university club sponsorship grants.",
+    "nfr1": "University Domain Authentication: Restrict account registration and login exclusively to verified university .edu email addresses via email OTP/verification link, blocking external non-student users from accessing the marketplace.",
+    "nfr2": "Physical Meetup Safety Enforcement: Mandate the selection of a pre-approved, well-lit campus Safe Exchange Zone (monitored by Campus Police) before enabling peer-to-peer messaging, and ensure zero financial data or payment transactions are stored or processed by the app.",
+    "nfr3": "Fast Barcode Scanning & Listing Usability: Ensure the mobile camera ISBN barcode scanner recognizes standard textbook barcodes and auto-populates book metadata (title, author, edition) within 3 seconds."
+  }
+}
