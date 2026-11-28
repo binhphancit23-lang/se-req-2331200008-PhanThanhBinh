@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:19:52.837Z",
+  "savedAt": "2026-11-28T08:57:45.024Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "7d620eaf-491e-4a69-83a9-0257ea4491fb",
+      "title": "US001: Live Shuttle GPS Map & Arrival ETA",
+      "description": "As a Student Commuter, I want to view live shuttle locations on a campus map with real-time arrival ETAs at my stop so I know when to leave my dorm or class.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Active shuttles update GPS pins on the map at least every 5 seconds.\n\n[ ] Pass/Fail: Tapping any stop displays the arrival countdown in minutes for the next shuttle.",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "Requirement: \"We want the app to suggest 'Safe Exchange Zones' (like the library lobby) for all physical meetups. The app should force users to select a safe zone before they can chat.\"\nWhy it is vague: The list of approved \"Safe Exchange Zones\" is undefined, and it is unclear whether locations are dynamically suggested based on user GPS proximity or chosen from a static campus list. Furthermore, forcing a selection before chatting lacks workflow details—such as whether both buyer and seller must agree on the zone or if one user's initial selection unlocks the chat.",
     "ambiguity2": "Requirement: \"Also, I want to be able to auction items, not just set a fixed price.\"\nWhy it is vague: The auction requirement lacks critical business rules and parameters, including minimum bid increments, default or customizable auction durations, reserve price options, anti-sniping rules, and how binding bids are enforced given that payments happen offline.",
