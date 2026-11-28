@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:50:09.756Z",
+  "groups": [
+    {
+      "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "faabb9b5-e3e7-4a96-a902-1414d74a1096",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The requirement to “warn me if I am choosing a class that starts at 8:00 AM” is unclear. It does not specify whether the system should display a notice, ask the student to confirm, or prevent the student from adding the class to the roadmap. It is also unclear whether students can change the warning time threshold.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
