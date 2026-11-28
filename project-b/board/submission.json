@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T07:15:36.702Z",
+  "groups": [
+    {
+      "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "faabb9b5-e3e7-4a96-a902-1414d74a1096",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Requirement: \"We want the app to suggest 'Safe Exchange Zones' (like the library lobby) for all physical meetups. The app should force users to select a safe zone before they can chat.\"\nWhy it is vague: The list of approved \"Safe Exchange Zones\" is undefined, and it is unclear whether locations are dynamically suggested based on user GPS proximity or chosen from a static campus list. Furthermore, forcing a selection before chatting lacks workflow details—such as whether both buyer and seller must agree on the zone or if one user's initial selection unlocks the chat.",
+    "ambiguity2": "The requirement to “link to the live database” does not specify which data must be synchronized, how often it must be updated, or what the system should do if the database is unavailable or the data is delayed. These details affect how the system checks course availability and prerequisites.",
+    "conflictSolution": "Conflict: The Registrar states that students should not be able to add a class to their roadmap if it is currently full in the live database. However, the Head of Advising wants students to plan a full 4-year academic roadmap in advance, where future semesters do not yet have live enrollment capacity data.\nProposed Solution: Implement a dual-mode roadmap system. For the immediate upcoming registration term, enforce real-time seat availability checks from the live Registrar database and block adding full classes (unless waitlisted). For future terms (Years 2–4) where live schedules are not yet published, allow students to add tentative course placeholders based on historical term offerings without live capacity restrictions.",
+    "nfr1": "Security & Access Control: Enforce strict role-based access control (RBAC) and authentication so that students can only view and edit their own schedules, completely preventing unauthorized access to other students' academic records.",
+    "nfr2": "Audit Logging: Automatically record immutable audit logs (capturing advisor ID, student ID, course code, timestamp, and reason) every time an advisor manually overrides a course prerequisite.",
+    "nfr3": "Usability & Real-Time Integration: Provide an intuitive drag-and-drop calendar interface that synchronizes with the live Registrar course database within 2 seconds to reflect accurate seat availability."
+  }
+}
