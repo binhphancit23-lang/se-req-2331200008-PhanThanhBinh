@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:58:35.303Z",
+  "savedAt": "2026-11-28T08:59:32.867Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -32,6 +32,16 @@
       "id": "3ed5a893-bdcd-4914-85f6-f35c36296ec6",
       "title": "US002: Real-Time Shuttle Seat Occupancy Indicator  Group: Standard Work | Status: To do |",
       "description": "As a Student Commuter, I want to see how crowded an approaching shuttle is (Low, Medium, or Full) so I can decide whether to wait for the next bus.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Each active shuttle displays a color-coded occupancy badge updated within 10 seconds of boarding.\n\n[ ] Pass/Fail: When a shuttle reaches 100% capacity, its status updates to \"Full\" and highlights the next available bus.",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "774199e0-850f-44b1-8bc0-b8f685e474f6",
+      "title": "US003: Stop Arrival & Route Delay Push Alerts",
+      "description": "As a Student Commuter, I want to subscribe to push notifications for shuttle arrival reminders and route detours so I never miss my ride or wait at a closed stop.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Users can set a custom alert (e.g., 5 minutes before arrival) for any saved campus stop.\n\n[ ] Pass/Fail: Publishing a route detour triggers an instant alert banner and notification to subscribed riders.",
       "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
       "status": "todo",
       "type": "User Story",
