@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:05:45.233Z",
+  "savedAt": "2026-11-28T08:08:46.557Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -22,6 +22,16 @@
       "id": "9e2676bc-1fb8-47c3-a16f-cbea49988c33",
       "title": "US001: Automated Prerequisite Validation",
       "description": "As a Student, I want the system to automatically validate course prerequisites before allowing me to add a class to my roadmap, so that I do not accidentally register for courses I am ineligible to take.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: When a student attempts to add Course B without having completed or scheduled Course A (its prerequisite), the system blocks the action and displays an error message specifying the missing prerequisite(s).\n\n[ ] Pass/Fail: When all prerequisites for Course B",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "0b7767f1-7cbc-4cf0-bc57-664b7f8ee4ba",
+      "title": "US002: Drag-and-Drop Multi-Term Course Planner",
+      "description": "As a Student, I want to drag and drop courses across multiple academic semesters on a visual roadmap, so that I can easily plan and reorganize my multi-year graduation schedule.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: When a student drags a course card from Fall 2026 to Spring 2027, the course moves to the target term and updates total term credits immediately.\n\n[ ] Pass/Fail: If moving a course causes a dependent course in an earlier or same semester to violate prerequisite order, the system high",
       "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
       "status": "todo",
       "type": "User Story",
