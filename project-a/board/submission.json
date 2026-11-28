@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:06:10.517Z",
+  "savedAt": "2026-11-28T08:05:45.233Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "9e2676bc-1fb8-47c3-a16f-cbea49988c33",
+      "title": "US001: Automated Prerequisite Validation",
+      "description": "As a Student, I want the system to automatically validate course prerequisites before allowing me to add a class to my roadmap, so that I do not accidentally register for courses I am ineligible to take.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: When a student attempts to add Course B without having completed or scheduled Course A (its prerequisite), the system blocks the action and displays an error message specifying the missing prerequisite(s).\n\n[ ] Pass/Fail: When all prerequisites for Course B",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "The requirement to “warn me if I am choosing a class that starts at 8:00 AM” is unclear. It does not specify whether the system should display a notice, ask the student to confirm, or prevent the student from adding the class to the roadmap. It is also unclear whether students can change the warning time threshold.",
     "ambiguity2": "The requirement to “link to the live database” does not specify which data must be synchronized, how often it must be updated, or what the system should do if the database is unavailable or the data is delayed. These details affect how the system checks course availability and prerequisites.",
