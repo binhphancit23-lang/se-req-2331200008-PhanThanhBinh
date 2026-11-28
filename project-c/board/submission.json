@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T09:04:09.562Z",
+  "savedAt": "2026-11-28T09:04:57.326Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -32,6 +32,16 @@
       "id": "ae930f6e-43b1-4e2f-a467-ad71f08dd937",
       "title": "US002: Dish Nutrition Facts & Macro Breakdown",
       "description": "As a Health-Conscious Student, I want to tap any menu item to view its calorie count, macronutrients, and full ingredient list so I can track my daily nutrition goals.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Tapping a dish opens a nutrition modal displaying calories, protein, carbs, fat, and ingredients.\n\n[ ] Pass/Fail: Adding items to a meal tray calculates total combined calories and macros in real time.",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "c317f165-8d5e-4695-9349-d51eed310e2e",
+      "title": "US003: Mobile Meal Pickup Ordering & Meal Plan Checkout",
+      "description": "As a Student Diner, I want to place a mobile pickup order and pay with my campus meal plan or dining dollars so I can skip long lunch lines between classes.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Users can customize eligible dishes, choose a pickup window, and complete checkout using campus meal credits.\n\n[ ] Pass/Fail: Submitting an order deducts the balance and generates a pickup order number with estimated ready time.",
       "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
       "status": "todo",
       "type": "User Story",
