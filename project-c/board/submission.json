@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T09:03:23.218Z",
+  "savedAt": "2026-11-28T09:04:09.562Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -22,6 +22,16 @@
       "id": "2cb80fa6-7901-487e-91b1-93dc0865e851",
       "title": "US001: Daily Dining Hall Menu & Dietary Filtering",
       "description": "As a Student Diner, I want to view daily dining hall menus and filter dishes by dietary tags (Vegan, Gluten-Free, Nut-Free) so I can quickly find safe meals on campus.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Selecting a dining hall and meal period displays all scheduled menu items with allergen icons.\n\n[ ] Pass/Fail: Toggling any dietary filter hides incompatible dishes within 1 second.",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "ae930f6e-43b1-4e2f-a467-ad71f08dd937",
+      "title": "US002: Dish Nutrition Facts & Macro Breakdown",
+      "description": "As a Health-Conscious Student, I want to tap any menu item to view its calorie count, macronutrients, and full ingredient list so I can track my daily nutrition goals.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Tapping a dish opens a nutrition modal displaying calories, protein, carbs, fat, and ingredients.\n\n[ ] Pass/Fail: Adding items to a meal tray calculates total combined calories and macros in real time.",
       "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
       "status": "todo",
       "type": "User Story",
