@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T08:09:59.664Z",
+  "savedAt": "2026-11-28T08:11:08.940Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -42,6 +42,16 @@
       "id": "31ab8061-1db1-4ee9-883e-6aee9b276af4",
       "title": "US003: Real-Time Graduation Progress & Credit Tracker",
       "description": "As a Student, I want to view a real-time breakdown of my completed, in-progress, and remaining degree credits categorized by Core, Major, and Elective requirements, so that I know whether I am on track to graduate on time.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: Adding or removing a 3-credit course in the planner updates the corresponding requirement category progress bar and remaining credit count within 1 second.\n\n[ ] Pass/Fail: When all degree category minimums and total credit requirements are",
+      "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "339f96df-35f6-43cc-9605-22b0af93edab",
+      "title": "US004: Academic Advisor Roadmap Review & Approval",
+      "description": "As an Academic Advisor, I want to review a student's submitted degree roadmap, leave inline comments on specific semesters, and mark the plan as \"Approved\" or \"Needs Revision\", so that I can guide students effectively during advising sessions.\n\nAcceptance Criteria:\n\n[ ] Pass/Fail: When a student submits a roadmap for review, the assigned advisor can open the roadmap, attach comments to individual terms, and change its status to \"Approved\" or \"Needs Revision\".\n\n[ ] Pass/Fail: Once an advisor subm",
       "groupId": "d19574df-fb62-4912-a5d1-ff69ce14a4c8",
       "status": "todo",
       "type": "User Story",
