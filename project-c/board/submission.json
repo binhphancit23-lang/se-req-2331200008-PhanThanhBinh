@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:23:56.518Z",
+  "savedAt": "2026-11-28T07:25:23.672Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -22,8 +22,8 @@
     "ambiguity1": "Requirement: \"I need to filter the entire menu. If I check 'No Peanuts', I don't even want to see the peanut butter cookie on the screen.\"\nWhy it is vague: The scope of \"entire menu\" and the exact allergen filtering behavior are ambiguous. It is unclear whether the filter only hides items containing peanuts as a direct ingredient or also hides items prepared in shared equipment (\"may contain traces of peanuts\"), and whether the user's allergen preference should persist across sessions or reset per order.",
     "ambiguity2": "Requirement: \"I need to be able to mark an item as 'Sold Out' instantly.\"\nWhy it is vague: \"Instantly\" lacks a measurable latency target (e.g., within 2 seconds), and the requirement does not specify how the system should handle edge cases—such as students who already have the item in their active shopping cart or are mid-checkout when the chef marks it as \"Sold Out\".",
     "conflictSolution": "Conflict: The Cafeteria Manager and Chef are struggling with chaotic 20-minute lunch queues and items selling out faster than the kitchen can handle during peak lunch rush. However, the Marketing Department wants to send push notifications at 11:30 AM (right at the start of the peak lunch rush) offering discounts on the daily special, which will trigger a massive spike in simultaneous orders and worsen kitchen bottlenecks.\nProposed Solution: Shift promotional push notifications to off-peak hours (e.g., 10:30 AM for early lunch pre-orders or 1:30 PM for late lunch) and cap daily special discount redemptions based on real-time kitchen inventory thresholds, automatically pausing the promo if stock drops below 15%.",
-    "nfr1": "University Domain Authentication: Restrict account registration and login exclusively to verified university .edu email addresses via email OTP/verification link, blocking external non-student users from accessing the marketplace.",
-    "nfr2": "Physical Meetup Safety Enforcement: Mandate the selection of a pre-approved, well-lit campus Safe Exchange Zone (monitored by Campus Police) before enabling peer-to-peer messaging, and ensure zero financial data or payment transactions are stored or processed by the app.",
-    "nfr3": "Fast Barcode Scanning & Listing Usability: Ensure the mobile camera ISBN barcode scanner recognizes standard textbook barcodes and auto-populates book metadata (title, author, edition) within 3 seconds."
+    "nfr1": "Offline Resilience & Auto-Sync: The Kitchen Display System (KDS) must operate offline without crashing or losing active queue data for at least 15 minutes during basement Wi-Fi outages, and automatically synchronize incoming/completed orders within 5 seconds once connectivity is restored.",
+    "nfr2": "Real-Time Menu & Order Synchronization: Inventory status updates (such as marking an item \"Sold Out\") and new student orders must propagate between the Kitchen Display System and student mobile apps in under 2 seconds.",
+    "nfr3": "Allergen Filtering Accuracy & Usability: Allergen filters (e.g., \"No Peanuts\") must completely hide all matching food items from the menu UI with 100% accuracy and zero accidental display, preventing allergic reactions and ordering anxiety."
   }
 }
