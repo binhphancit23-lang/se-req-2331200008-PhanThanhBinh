@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:02:11.375Z",
+  "savedAt": "2026-11-28T07:06:10.517Z",
   "groups": [
     {
       "id": "cfacb996-98f2-485d-a9b7-f2c04fbc3f6d",
@@ -22,8 +22,8 @@
     "ambiguity1": "The requirement to “warn me if I am choosing a class that starts at 8:00 AM” is unclear. It does not specify whether the system should display a notice, ask the student to confirm, or prevent the student from adding the class to the roadmap. It is also unclear whether students can change the warning time threshold.",
     "ambiguity2": "The requirement to “link to the live database” does not specify which data must be synchronized, how often it must be updated, or what the system should do if the database is unavailable or the data is delayed. These details affect how the system checks course availability and prerequisites.",
     "conflictSolution": "Conflict: The Registrar states that students should not be able to add a class to their roadmap if it is currently full in the live database. However, the Head of Advising wants students to plan a full 4-year academic roadmap in advance, where future semesters do not yet have live enrollment capacity data.\nProposed Solution: Implement a dual-mode roadmap system. For the immediate upcoming registration term, enforce real-time seat availability checks from the live Registrar database and block adding full classes (unless waitlisted). For future terms (Years 2–4) where live schedules are not yet published, allow students to add tentative course placeholders based on historical term offerings without live capacity restrictions.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security & Access Control: Enforce strict role-based access control (RBAC) and authentication so that students can only view and edit their own schedules, completely preventing unauthorized access to other students' academic records.",
+    "nfr2": "Audit Logging: Automatically record immutable audit logs (capturing advisor ID, student ID, course code, timestamp, and reason) every time an advisor manually overrides a course prerequisite.",
+    "nfr3": "Usability & Real-Time Integration: Provide an intuitive drag-and-drop calendar interface that synchronizes with the live Registrar course database within 2 seconds to reflect accurate seat availability."
   }
 }
